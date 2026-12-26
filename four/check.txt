@@ -1,0 +1,5 @@
+path assignments 28028
+sleepers 1 company False assignments 4156
+sleepers 1 company True assignments 1360
+sleepers 2 company False assignments 456
+sleepers 3 company False assignments 192
