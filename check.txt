@@ -1,0 +1,6 @@
+sites 2 ambient dimension 2 first site coefficients 16/15 -52/45
+sites 2 ambient dimension 5 first site coefficients 100/99 -910/891
+sites 3 ambient dimension 2 first site coefficients 15/14 -172/147
+sites 3 ambient dimension 5 first site coefficients 99/98 -22075/21609
+sites 4 ambient dimension 2 first site coefficients 7/6 -10/7
+sites 4 ambient dimension 5 first site coefficients 49/48 -3275/3136
